@@ -20,6 +20,10 @@ benchmark/captures/*
 
 # OS / editor
 .DS_Store
+._*
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
 .idea/
 .vscode/
 
